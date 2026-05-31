@@ -1,0 +1,6 @@
+{
+  "input_dir": "input",
+  "output_dir": "output",
+  "min_ascii_run_length": 8,
+  "include_ascii_spaces": true
+}
